@@ -1,0 +1,9 @@
+project: savantenvs/OpenFusion
+target: fuzz_shard_packet
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_shard_packet/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_shard_packet
+    libfuzzer: true
+    timeout: 10
